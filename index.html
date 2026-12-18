@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SADA Capital Partners</title>
+<meta name="claude:search" content="Website for SADA Capital Partners, a commercial real estate investment firm. Visitors read about the firm, a message from its CEO,'s approach, see some of its properties, and find contact details for its corporate headquarters. Full-screen aerial hero photo of an office campus, property cards and a photo gallery of office buildings, white content bands and a contact form, like a private equity or real estate firm homepage.">
+<link rel="icon" href="images/mark.png">
+<meta name="description" content="SADA Capital Partners LLC invests in commercial real estate, commercial mortgage notes and value-add properties. Global knowledge and local expertise in capital growth.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1118);--ink:light-dark(#10171f,#e9eef3);--mute:light-dark(#55606b,#9aa6b2);
+--deep:#0d1720;--deep2:#15232f;--line:light-dark(#dfe4e8,#22303c);--panel:light-dark(#f2f5f7,#121b24);
+--glass:#8fc9e6;--accent:#c9a46a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h1{font-size:clamp(40px,6.2vw,80px);letter-spacing:-.01em}
+h2{font-size:clamp(34px,4.4vw,52px)}
+h3{font-size:30px}
+p{margin:0 0 1em;max-width:62ch}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(5vw,16px)}
+.band{padding-block:clamp(56px,8vw,120px)}
+.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mute)}
+
+/* nav */
+header{position:fixed;inset:0 0 auto;z-index:10;transition:background .3s}
+header.solid{background:rgba(13,23,32,.92);backdrop-filter:blur(10px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;color:#fff}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:600;letter-spacing:.02em}
+.logo b{font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;letter-spacing:.04em}
+.logo span{font-size:13px;opacity:.75;font-weight:500}
+nav{display:flex;gap:28px;font-size:15px}
+nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;background:#fff;color:var(--deep);font-weight:600;text-decoration:none;border:0;font-size:16px;cursor:pointer}
+.btn.ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--glass);outline-offset:3px}
+@media(max-width:820px){nav{display:none}}
+
+/* hero */
+.hero{position:relative;min-height:max(64vw,560px);background:#0d1720;color:#fff;display:grid;align-items:start;overflow:hidden}
+.hero img.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.hero .wrap{position:relative;padding-block:clamp(72px,6vw,96px) 0;width:100%}
+.stack{display:inline-grid;justify-items:center;text-align:center;max-width:100%}
+.hero h1{max-width:none;font-size:clamp(30px,3.2vw,50px);line-height:1.1}
+.intro{display:grid;justify-items:center;text-align:center;gap:clamp(10px,1.2vw,16px)}
+.intro p{margin:0!important;max-width:46ch;font-size:clamp(15px,1.2vw,18px)!important}
+@media(max-width:900px){.hero{min-height:100svh}.stack{display:grid}}
+.hero-logo{width:clamp(130px,10.4vw,182px);height:auto;margin:0 auto clamp(14px,1.6vw,24px);filter:drop-shadow(0 2px 12px rgba(0,0,0,.35))}
+.hero p{color:#dde6ee;font-size:clamp(17px,1.5vw,19px);max-width:44ch;margin:20px 0 0;text-shadow:0 1px 8px rgba(0,0,0,.4)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,18,26,.78) 0%,rgba(10,18,26,.5) 38%,rgba(10,18,26,0) 62%),linear-gradient(90deg,rgba(10,18,26,.45) 0%,transparent 60%);pointer-events:none}
+.hero .wrap{z-index:1}
+.hero-logo{display:block}
+@media(max-width:820px){.hero:after{background:linear-gradient(180deg,rgba(10,18,26,.85) 0%,rgba(10,18,26,.6) 55%,rgba(10,18,26,.1) 80%)}}
+
+/* about */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(32px,6vw,96px);align-items:start}
+@media(max-width:820px){.split{grid-template-columns:1fr}}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border-block:1px solid var(--line);margin-top:clamp(48px,6vw,80px)}
+.pillars div{background:var(--bg);padding:32px 28px 28px 0}
+.pillars div+div{padding-left:28px}
+.pillars h3{font-size:26px;margin-bottom:12px}
+.pillars p{color:var(--mute);font-size:15.5px;margin:0}
+@media(max-width:820px){.pillars{grid-template-columns:1fr}.pillars div,.pillars div+div{padding:28px 0}}
+
+/* properties */
+.props{background:var(--deep);color:#fff}
+.props .lead{color:#a9b8c6}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cards .card:last-child .ph{aspect-ratio:16/11}.cards .card:last-child .body{align-self:center}}@media(max-width:640px){.cards{grid-template-columns:1fr}.cards .card:last-child{display:block}.cards .card:last-child .ph{aspect-ratio:4/3}}
+.card{background:var(--deep2);border-radius:6px;overflow:hidden}
+.card .ph{aspect-ratio:4/3;position:relative;background:#1d3142}
+.card .ph svg,.card .ph img{width:100%;height:100%;object-fit:cover}
+.card .tag{position:absolute;left:16px;top:16px;background:rgba(13,23,32,.75);backdrop-filter:blur(6px);padding:6px 12px;border-radius:999px;font-size:13px}
+.card .body{padding:28px}
+.card h3{margin-bottom:8px}
+.card p{color:#a9b8c6;margin:0}
+.card .meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:16px;font-size:14px;color:#d6e1ea}
+
+.gallery{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:clamp(200px,22vw,300px);gap:24px;margin-top:24px}
+.gallery figure{margin:0;position:relative;border-radius:6px;overflow:hidden}
+.gallery .w2{grid-column:span 2}.gallery .tall{grid-row:span 2}
+.gallery img{width:100%;height:100%;object-fit:cover}
+.gallery figcaption{position:absolute;left:16px;bottom:16px;background:rgba(13,23,32,.75);padding:6px 12px;border-radius:999px;font-size:13px}
+@media(max-width:820px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:220px}.gallery .tall{grid-row:span 2}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr;grid-auto-rows:240px}.gallery .w2{grid-column:auto}.gallery .tall{grid-row:span 2}}
+.ceo{background:var(--panel)}
+.ceo-grid{display:grid;align-items:start;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:clamp(32px,6vw,96px)}
+@media(min-width:821px){.ceo-side{position:sticky;top:96px}}
+@media(max-width:820px){.ceo-grid{grid-template-columns:1fr}.ceo-side{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 24px;align-items:end}.ceo-side h2{grid-column:1/-1}.ceo-side .sig{border:0;padding:0}}
+@media(max-width:480px){.ceo-side{grid-template-columns:1fr}}
+.portrait{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:6px;margin-top:32px}
+.ph-ceo{display:grid;place-items:center;background:var(--deep2);color:#5d7488;font-family:"Instrument Serif",serif;font-size:120px}
+.sig{margin-top:24px;border-top:1px solid var(--line);padding-top:20px}
+.sig b{display:block;font-family:"Instrument Serif",serif;font-weight:400;font-size:30px;line-height:1.1}
+.sig span{color:var(--mute);font-size:15px}
+.letter p{font-size:17px}
+.letter .open{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.4vw,30px);line-height:1.3;margin-bottom:1.2em}
+/* esg */
+.esg{background:var(--panel)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
+.steps div{border-top:2px solid var(--ink);padding-top:16px}
+.steps b{display:block;font-size:17px;margin-bottom:6px}
+.steps span{color:var(--mute);font-size:15px}
+@media(max-width:820px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.steps{grid-template-columns:1fr}}
+
+/* careers */
+.careers .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.careers .btn{background:var(--deep);color:#fff}
+
+/* contact */
+.contact{background:var(--deep);color:#fff}
+.contact .lead{color:#a9b8c6}
+.addr{font-family:"Instrument Serif",serif;font-size:clamp(26px,3vw,36px);line-height:1.2;margin:32px 0}
+.addr small{display:block;font-family:Inter,sans-serif;font-size:14px;color:#a9b8c6;margin-bottom:8px}
+.mail{font-size:20px;text-decoration:none;border-bottom:1px solid var(--accent);padding-bottom:2px}
+form{display:grid;gap:16px;background:var(--deep2);padding:clamp(24px,3vw,40px);border-radius:6px}
+label{font-size:14px;color:#c9d6e2;display:grid;gap:6px}
+input,textarea{font:16px Inter,sans-serif;padding:14px;border-radius:4px;border:1px solid #2c4051;background:#0d1720;color:#fff;width:100%}
+textarea{min-height:130px;resize:vertical}
+.row2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+@media(max-width:520px){.row2{grid-template-columns:1fr}}
+#sent{color:var(--glass);margin:0;min-height:1.5em}
+footer{background:#081018;color:#8494a3;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding-block:32px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <span></span>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#ceo">CEO message</a>
+      <a href="#properties">Properties</a>
+      <a href="#esg">ESG</a>
+      <a href="#careers">Careers</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="home">
+  <img class="scene" src="images/hero-campus.jpg" alt="Aerial view of the Highland Landmark office campus in Downers Grove, Illinois">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><pattern id="win" width="22" height="18" patternUnits="userSpaceOnUse"><path d="M0 17.5H22M21.5 0V18" stroke="#0d1d2a" stroke-opacity=".55"/></pattern></defs></svg>
+  <div class="wrap">
+    <div class="stack">
+    <img class="hero-logo" src="images/logo-light.png" alt="SADA Capital Partners LLC">
+    <div class="intro">
+    <h1>Global knowledge. Local expertise.</h1>
+    <p>SADA Capital Partners invests in commercial real estate and commercial mortgage notes, building lasting value through disciplined, hands-on ownership.</p>
+    </div>
+    </div>
+
+  </div>
+</section>
+
+<section class="band" id="about">
+  <div class="wrap">
+    <div class="split">
+      <h2>We look for value when others are fearful.</h2>
+      <div>
+        <p class="lead">And we stay cautious when others are bullish. That discipline has guided SADA Capital Partners from the start, producing a track record of above-average returns from commercial mortgage notes, bank-owned real estate and value-add commercial property.</p>
+        <p>Every investment begins with rigorous due diligence. We pair a global view of capital markets with deep, on-the-ground knowledge of the neighborhoods, tenants and buildings we own, so we can act decisively when the right opportunity appears.</p>
+      </div>
+    </div>
+    <div class="pillars">
+      <div><h3>Commercial real estate</h3><p>Office, retail and mixed-use assets acquired with a clear plan to reposition, lease up and operate for the long term.</p></div>
+      <div><h3>Mortgage notes</h3><p>Performing and non-performing commercial notes and bank-owned properties, bought at a discount and resolved with care.</p></div>
+      <div><h3>Active management</h3><p>Hands-on ownership: capital improvements, tenant relationships and operations run by our own team.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band ceo" id="ceo">
+  <div class="wrap ceo-grid">
+    <div class="ceo-side">
+      <h2>A message from our CEO</h2>
+      <img class="portrait" src="images/ceo.jpg" alt="Shaukat Sindhu Chaudhary, CEO of SADA Capital Partners, in his office" style="object-position:58% 30%">
+      <div class="sig"><b>Shaukat Sindhu Chaudhary</b><span>Chief Executive Officer<br>SADA Capital Partners LLC</span></div>
+    </div>
+    <div class="letter">
+      <p class="open">Real estate is more than an asset class. It is where people build careers, raise companies and serve their communities. At SADA Capital Partners, we never forget that every building we own carries that responsibility.</p>
+      <p>Since our founding, we have followed a simple discipline: look for value when others are fearful, and stay patient when others are euphoric. That conviction has guided us through changing markets and allowed us to acquire exceptional properties, from Highland Landmark Tower, now home to our corporate headquarters in Downers Grove, to Dickies World Headquarters and The Tower in downtown Fort Worth.</p>
+      <p>Our commitment rests on three promises. To our tenants, we promise well-run, welcoming buildings and an owner who is always responsive. To our partners and investors, we promise rigorous underwriting, transparency and careful stewardship of every dollar entrusted to us. And to the communities where we invest, we promise to improve the places we own, so they are stronger for our being there.</p>
+      <p>We are a hands-on firm. We know our buildings floor by floor and our tenants by name, and we invest in the people, systems and capital improvements that create lasting value rather than short-term gains.</p>
+      <p>The years ahead will bring new challenges and new opportunities. We will meet both with the same integrity, hard work and long-term perspective that have defined SADA from the start. Thank you for your trust and partnership.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band props" id="properties">
+  <div class="wrap">
+    <h2>Some of our properties</h2>
+    <p class="lead" style="margin-top:16px">A look at buildings in the SADA Capital portfolio, from Downers Grove to downtown Fort Worth.</p>
+    <div class="cards">
+      <article class="card">
+        <div class="ph">
+          <img src="images/highland-boardroom.jpg" alt="Executive boardroom at Highland Landmark Tower" loading="lazy">
+          <span class="tag">Corporate headquarters</span>
+        </div>
+        <div class="body">
+          <h3>Highland Landmark Tower</h3>
+          <p>Modern glass office tower in the Highland Landmark office park, home to SADA Capital's corporate headquarters, with an executive boardroom, tenant lounges and a café overlooking the grounds.</p>
+          <div class="meta"><span>3005 Highland Parkway</span><span>Downers Grove, Illinois</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph">
+          <img src="images/dickies-hq.jpg" alt="Dickies World Headquarters at 500 Taylor Street, Fort Worth, at night" loading="lazy">
+          <span class="tag">Corporate headquarters</span>
+        </div>
+        <div class="body">
+          <h3>Dickies World Headquarters</h3>
+          <p>Global headquarters of the Dickies workwear brand, in a striking downtown building with a lit facade and street-level entrance.</p>
+          <div class="meta"><span>500 Taylor Street</span><span>Fort Worth, Texas</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph">
+          <img src="images/tower-dusk.jpg" alt="The Tower in downtown Fort Worth at dusk" loading="lazy" style="object-position:50% 30%">
+          <span class="tag">Mixed use</span>
+        </div>
+        <div class="body">
+          <h3>The Tower</h3>
+          <p>Landmark glass high-rise in the heart of downtown Fort Worth, with restaurants and a landscaped plaza at street level.</p>
+          <div class="meta"><span>Downtown Fort Worth, Texas</span></div>
+        </div>
+      </article>
+    </div>
+    <div class="gallery">
+      <figure class="w2"><img src="images/highland-exterior.jpg" alt="Highland Landmark Tower exterior, Downers Grove" loading="lazy" style="object-position:50% 40%"><figcaption>Highland Landmark Tower, Downers Grove</figcaption></figure>
+      <figure class="tall"><img src="images/tower-day.jpg" alt="The Tower, Fort Worth, on a clear day" loading="lazy"><figcaption>The Tower, Fort Worth</figcaption></figure>
+      <figure><img src="images/highland-lounge.jpg" alt="Tenant lounge with wood-slat ceiling at Highland Landmark Tower" loading="lazy"><figcaption>Highland Landmark lounge</figcaption></figure>
+      <figure><img src="images/highland-cafe.jpg" alt="Café seating along the windows at Highland Landmark Tower" loading="lazy"><figcaption>Highland Landmark café</figcaption></figure>
+      <figure class="w2"><img src="images/tower-street.jpg" alt="Street-level restaurants at The Tower, Fort Worth, at night" loading="lazy"><figcaption>The Tower at street level</figcaption></figure>
+      <figure><img src="images/tower-garden.jpg" alt="Landscaped seating garden at the entrance of The Tower" loading="lazy"><figcaption>The Tower garden entrance</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band esg" id="esg">
+  <div class="wrap">
+    <div class="split">
+      <h2>Responsible ownership, built in.</h2>
+      <p class="lead">SADA Capital is committed to environmental, social and governance practices across its portfolio, improving the buildings we own for the tenants and communities who use them.</p>
+    </div>
+    <div class="steps">
+      <div><b>Efficient buildings</b><span>Upgrades to lighting, mechanical systems and controls that cut energy use.</span></div>
+      <div><b>Healthy workplaces</b><span>Well-maintained, comfortable spaces that tenants want to stay in.</span></div>
+      <div><b>Local communities</b><span>Revitalizing properties that strengthen the neighborhoods around them.</span></div>
+      <div><b>Sound governance</b><span>Transparent reporting and careful stewardship of investor capital.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band careers" id="careers">
+  <div class="wrap">
+    <div>
+      <h2>Join the SADA team</h2>
+      <p class="lead" style="margin-top:16px">We're always glad to hear from talented people in real estate, finance and property management.</p>
+    </div>
+    <a class="btn" href="mailto:info@sadallc.com?subject=Careers%20at%20SADA">Send us your résumé</a>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap split">
+    <div>
+      <h2>Contact us</h2>
+      <div class="addr"><small>Corporate headquarters</small>3005 Highland Parkway<br>Downers Grove, Illinois 60515</div>
+      <a class="mail" href="mailto:info@sadallc.com">info@sadallc.com</a>
+    </div>
+    <form id="f">
+      <div class="row2">
+        <label>Name<input id="name" name="name" required autocomplete="name"></label>
+        <label>Email<input id="email" name="email" type="email" required autocomplete="email"></label>
+      </div>
+      <label>Company<input id="company" name="company" autocomplete="organization"></label>
+      <label>Message<textarea id="msg" name="message" required></textarea></label>
+      <button class="btn" type="submit">Send message</button>
+      <p id="sent" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 SADA Capital Partners LLC. All rights reserved.</span>
+    <span>3005 Highland Parkway, Downers Grove, IL 60515 · info@sadallc.com</span>
+  </div>
+</footer>
+
+<script>
+{
+  const h = document.getElementById('top');
+  const onScroll = () => h.classList.toggle('solid', scrollY > 40);
+  addEventListener('scroll', onScroll, {passive:true}); onScroll();
+  const f = document.getElementById('f');
+  f.addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value;
+    const body = encodeURIComponent(`${v('msg')}\n\n${v('name')}\n${v('company')}\n${v('email')}`);
+    location.href = `mailto:info@sadallc.com?subject=${encodeURIComponent('Website inquiry from ' + v('name'))}&body=${body}`;
+    document.getElementById('sent').textContent = 'Your email app should open with your message. You can also write to info@sadallc.com directly.';
+  });
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
