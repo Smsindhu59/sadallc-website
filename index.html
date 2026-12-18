@@ -74,7 +74,7 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 /* properties */
 .props{background:var(--deep);color:#fff}
 .props .lead{color:#a9b8c6}
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:48px}
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;margin-top:48px}
 @media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.cards .card:last-child{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cards .card:last-child .ph{aspect-ratio:16/11}.cards .card:last-child .body{align-self:center}}@media(max-width:640px){.cards{grid-template-columns:1fr}.cards .card:last-child{display:block}.cards .card:last-child .ph{aspect-ratio:4/3}}
 .card{background:var(--deep2);border-radius:6px;overflow:hidden}
 .card .ph{aspect-ratio:4/3;position:relative;background:#1d3142}
@@ -104,6 +104,10 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 .sig span{color:var(--mute);font-size:15px}
 .letter p{font-size:17px}
 .letter .open{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.4vw,30px);line-height:1.3;margin-bottom:1.2em}
+.cards .card{grid-column:span 2}.cards .card:nth-child(n+4){grid-column:span 3}
+.cards .card:nth-child(n+4) .ph{aspect-ratio:16/9}
+@media(max-width:1000px){.cards .card,.cards .card:nth-child(n+4){grid-column:auto}.cards .card:nth-child(n+4) .ph{aspect-ratio:4/3}.cards .card.card:last-child{grid-column:1/-1}.cards .card.card:last-child .ph{aspect-ratio:16/11}}
+@media(max-width:640px){.cards .card.card:last-child .ph{aspect-ratio:4/3}}
 /* esg */
 .esg{background:var(--panel)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
@@ -203,7 +207,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
 <section class="band props" id="properties">
   <div class="wrap">
     <h2>Some of our properties</h2>
-    <p class="lead" style="margin-top:16px">A look at buildings in the SADA Capital portfolio, from Downers Grove to downtown Fort Worth.</p>
+    <p class="lead" style="margin-top:16px">A look at buildings in the SADA Capital portfolio, across the Chicago suburbs and downtown Fort Worth.</p>
     <div class="cards">
       <article class="card">
         <div class="ph">
@@ -238,6 +242,28 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <div class="meta"><span>Downtown Fort Worth, Texas</span></div>
         </div>
       </article>
+      <article class="card">
+        <div class="ph">
+          <img src="images/ewcc-front.jpg" alt="East West Corporate Center office park in Naperville, Illinois" loading="lazy">
+          <span class="tag">Office park</span>
+        </div>
+        <div class="body">
+          <h3>East West Corporate Center</h3>
+          <p>Two-building office park of about 197,000 square feet on 15.8 acres, with high visibility on Diehl Road near I-88 and Route 59.</p>
+          <div class="meta"><span>1751 and 1771 West Diehl Road</span><span>Naperville, Illinois</span></div>
+        </div>
+      </article>
+      <article class="card">
+        <div class="ph">
+          <img src="images/aurora-front.jpg" alt="1444 North Farnsworth Avenue office building in Aurora, Illinois" loading="lazy">
+          <span class="tag">Office</span>
+        </div>
+        <div class="body">
+          <h3>1444 Farnsworth Offices</h3>
+          <p>Six-story, multi-tenant office building of 47,220 square feet near I-88 and the Chicago Premium Outlets, with a conference facility, tenant lounge and fitness center.</p>
+          <div class="meta"><span>1444 North Farnsworth Avenue</span><span>Aurora, Illinois</span></div>
+        </div>
+      </article>
     </div>
     <div class="gallery">
       <figure class="w2"><img src="images/highland-exterior.jpg" alt="Highland Landmark Tower exterior, Downers Grove" loading="lazy" style="object-position:50% 40%"><figcaption>Highland Landmark Tower, Downers Grove</figcaption></figure>
@@ -246,6 +272,9 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       <figure><img src="images/highland-cafe.jpg" alt="Café seating along the windows at Highland Landmark Tower" loading="lazy"><figcaption>Highland Landmark café</figcaption></figure>
       <figure class="w2"><img src="images/tower-street.jpg" alt="Street-level restaurants at The Tower, Fort Worth, at night" loading="lazy"><figcaption>The Tower at street level</figcaption></figure>
       <figure><img src="images/tower-garden.jpg" alt="Landscaped seating garden at the entrance of The Tower" loading="lazy"><figcaption>The Tower garden entrance</figcaption></figure>
+      <figure><img src="images/ewcc-building.jpg" alt="East West Corporate Center building and grounds" loading="lazy"><figcaption>East West Corporate Center, Naperville</figcaption></figure>
+      <figure><img src="images/ewcc-lake.jpg" alt="East West Corporate Center seen across the pond" loading="lazy"><figcaption>East West Corporate Center grounds</figcaption></figure>
+      <figure><img src="images/aurora-sign.jpg" alt="1444 Farnsworth Offices entrance sign and landscaping" loading="lazy" style="object-position:50% 70%"><figcaption>1444 Farnsworth Offices, Aurora</figcaption></figure>
     </div>
   </div>
 </section>
