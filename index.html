@@ -131,6 +131,17 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 
 .gallery{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:auto}.gallery figure{aspect-ratio:3/2}
 @media(max-width:520px){.gallery{grid-template-columns:1fr}}
+.hlrow{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.hlcol{display:grid;gap:24px;align-content:start}
+.hlcol figure{margin:0;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:3/2}
+.hlcol img{width:100%;height:100%;object-fit:cover}
+.hlcol figcaption{position:absolute;left:12px;bottom:12px;background:rgba(13,23,32,.75);padding:5px 11px;border-radius:999px;font-size:13px}
+.cards .hlrow .card.hl{grid-column:auto;display:flex;flex-direction:column}
+.cards .hlrow .card.hl .body{align-self:stretch}
+.hlrow .card.hl .ph{aspect-ratio:auto;flex:1 1 0;min-height:140px}
+.cards .hlrow .card.hl .body{padding:18px 22px}
+@media(max-width:1000px){.hlrow{grid-template-columns:1fr 1fr}.cards .hlrow .card.hl{grid-column:1/-1;order:-1;display:flex}.hlrow .card.hl .ph{flex:none;aspect-ratio:16/9}}
+@media(max-width:640px){.hlrow{grid-template-columns:1fr}}
 /* esg */
 .esg{background:var(--panel)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
@@ -258,14 +269,14 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <figure><img src="images/tower-garden.jpg" alt="Landscaped seating garden at the entrance of The Tower" loading="lazy"><figcaption>The Tower entrance</figcaption></figure>
         <figure><img src="images/tower-street.jpg" alt="The Tower at street level at night, Fort Worth" loading="lazy"><figcaption>The Tower at night</figcaption></figure>
       </div>
-      <article class="card side">
-        <div class="ph"><img src="images/highland-boardroom.jpg" alt="Executive boardroom at SADA Highland Landmark" loading="lazy"></div>
-        <div class="body"><h3>Executive boardroom</h3><p>SADA Highland Landmark, Downers Grove</p></div>
-      </article>
-      <article class="card hl">
+      <div class="hlrow">
+        <div class="hlcol">
+          <figure><img src="images/highland-boardroom.jpg" alt="Executive boardroom at SADA Highland Landmark" loading="lazy"><figcaption>Boardroom</figcaption></figure>
+          <figure><img src="images/highland-lounge.jpg" alt="Tenant lounge with wood-slat ceiling at SADA Highland Landmark" loading="lazy"><figcaption>Tenant lounge</figcaption></figure>
+        </div>
+        <article class="card hl">
         <div class="ph">
           <img src="images/highland-exterior.jpg" alt="SADA Highland Landmark with SADA Capital signage, Downers Grove" loading="lazy" style="object-position:50% 35%">
-          <span class="tag">Corporate headquarters</span>
         </div>
         <div class="body">
           <h3>SADA Highland Landmark</h3>
@@ -273,10 +284,11 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <div class="meta"><span>3005 Highland Parkway, Downers Grove, Illinois</span></div>
         </div>
       </article>
-      <article class="card side">
-        <div class="ph"><img src="images/highland-lounge.jpg" alt="Tenant lounge with wood-slat ceiling at SADA Highland Landmark" loading="lazy"></div>
-        <div class="body"><h3>Tenant lounge</h3><p>SADA Highland Landmark, Downers Grove</p></div>
-      </article>
+        <div class="hlcol">
+          <figure><img src="images/highland-stair.jpg" alt="Open staircase and café area at SADA Highland Landmark" loading="lazy"><figcaption>Staircase</figcaption></figure>
+          <figure><img src="images/highland-cafe.jpg" alt="Café seating along the windows at SADA Highland Landmark" loading="lazy"><figcaption>Café</figcaption></figure>
+        </div>
+      </div>
       <article class="card wide">
         <div class="ph">
           <img src="images/ewcc-front.jpg" alt="East West Corporate Center office park in Naperville, Illinois" loading="lazy">
@@ -301,8 +313,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       </article>
     </div>
     <div class="gallery">
-      <figure><img src="images/highland-stair.jpg" alt="Open staircase and café area at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark staircase</figcaption></figure>
-      <figure><img src="images/highland-cafe.jpg" alt="Café seating along the windows at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark café</figcaption></figure>
       <figure><img src="images/ewcc-building.jpg" alt="East West Corporate Center building and grounds" loading="lazy"><figcaption>East West Corporate Center, Naperville</figcaption></figure>
       <figure><img src="images/ewcc-lobby.jpg" alt="Lobby of Building One at 1751 West Diehl Road, East West Corporate Center" loading="lazy"><figcaption>East West Corporate Center, Building One lobby</figcaption></figure>
     </div>
