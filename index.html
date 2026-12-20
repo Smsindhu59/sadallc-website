@@ -144,11 +144,17 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 @media(max-width:640px){.hlrow{grid-template-columns:1fr}}
 .cards .card.dk{display:flex;flex-direction:column}
 .cards .card.dk .ph{aspect-ratio:1761/902}
-.cards .card.dk .body{flex:1;display:flex;flex-direction:column}
+.cards .card.dk .body{display:flex;flex-direction:column}
 .cards .card.dk .body .meta{margin-top:auto;padding-top:16px}
 .toprow{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
 .toprow>*{grid-column:auto!important}
-@media(max-width:1000px){.toprow{grid-template-columns:1fr 1fr}.toprow .card.dk{grid-column:1/-1!important;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.toprow .card.dk .body{align-self:center}.toprow .stackph{grid-template-columns:1fr!important}}
+.dkcol{display:grid;grid-template-columns:minmax(0,1fr);gap:24px;align-content:start}
+.dkcol>*{justify-self:stretch;width:100%}
+.dkg{margin:0;position:relative;border-radius:6px;overflow:hidden;aspect-ratio:1406/920;width:100%}
+.dkg img{display:block}
+.dkg img{width:100%;height:100%;object-fit:cover}
+.dkg figcaption{position:absolute;left:16px;bottom:16px;background:rgba(13,23,32,.75);padding:6px 12px;border-radius:999px;font-size:13px}
+@media(max-width:1000px){.toprow{grid-template-columns:1fr 1fr}.toprow .dkcol{grid-column:1/-1!important;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:stretch}.toprow .dkg{aspect-ratio:auto;height:100%}.toprow .dkg img{position:absolute;inset:0}.toprow .card.dk{display:flex;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}.toprow .card.dk .body{align-self:center}.toprow .stackph{grid-template-columns:1fr!important}}
 @media(max-width:640px){.toprow{grid-template-columns:1fr}.toprow .card.dk{display:block}}
 .cards .stackph{grid-template-rows:none;align-content:start}
 .cards .stackph figure{aspect-ratio:3/2}
@@ -256,7 +262,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     <p class="lead" style="margin-top:16px">A look at buildings in the SADA Capital portfolio, across the Chicago suburbs and downtown Fort Worth.</p>
     <div class="cards">
       <div class="toprow">
-        <article class="card dk">
+        <div class="dkcol">
+          <article class="card dk">
           <div class="ph">
             <img src="images/dickies-hq.jpg" alt="Dickies World Headquarters at 500 Taylor Street, Fort Worth, at night" loading="lazy">
           </div>
@@ -266,6 +273,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
             <div class="meta"><span>500 Taylor Street</span><span>Fort Worth, Texas</span></div>
           </div>
         </article>
+          <figure class="dkg"><img src="images/dickies-garden.jpg" alt="Landscaped garden seating at Dickies World Headquarters" loading="lazy"><figcaption>Dickies World Headquarters</figcaption></figure>
+        </div>
         <article class="card">
           <div class="ph tall-ph">
             <img src="images/tower-aerial.jpg" alt="The Tower in downtown Fort Worth at dusk, full building from crown to street" loading="lazy">
