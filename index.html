@@ -192,7 +192,7 @@ textarea{min-height:130px;resize:vertical}
 footer{background:#081018;color:#8494a3;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;padding-block:32px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
-</style>
+.ewrow{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}.ewrow>.card.ew{grid-column:auto!important;order:0}.ewrow .card.ew .ph{aspect-ratio:16/9}.ewcol{display:flex;flex-direction:column;gap:24px}.ewcol figure{margin:0;position:relative;border-radius:6px;overflow:hidden;flex:1 1 0;min-height:200px}.ewcol img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.ewcol figcaption{position:absolute;left:12px;bottom:12px;background:rgba(13,23,32,.75);padding:5px 11px;border-radius:999px;font-size:13px}.cards .card.fw{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);order:3}.cards .card.fw .ph{aspect-ratio:16/11}.cards .card.fw .body{align-self:center}@media(max-width:1000px){.ewrow{grid-template-columns:1fr}.ewcol figure{flex:none;aspect-ratio:16/10}.cards .card.fw{display:block}.cards .card.fw .ph{aspect-ratio:4/3}}</style>
 </head>
 <body>
 
@@ -307,18 +307,24 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <figure><img src="images/highland-cafe.jpg" alt="Tenant lounge seating along the windows at SADA Highland Landmark" loading="lazy"><figcaption>Tenant lounge</figcaption></figure>
         </div>
       </div>
-      <article class="card wide">
-        <div class="ph">
-          <img src="images/ewcc-front.jpg" alt="East West Corporate Center office park in Naperville, Illinois" loading="lazy">
-          <span class="tag">Office park</span>
+      <div class="ewrow">
+        <article class="card ew">
+          <div class="ph">
+            <img src="images/ewcc-front.jpg" alt="East West Corporate Center office park in Naperville, Illinois" loading="lazy">
+            <span class="tag">Office park</span>
+          </div>
+          <div class="body">
+            <h3>East West Corporate Center</h3>
+            <p>Two-building office park of about 197,000 square feet on 15.8 acres, with high visibility on Diehl Road near I-88 and Route 59.</p>
+            <div class="meta"><span>1751 and 1771 West Diehl Road</span><span>Naperville, Illinois</span></div>
+          </div>
+        </article>
+        <div class="ewcol">
+          <figure><img src="images/ewcc-building.jpg" alt="East West Corporate Center building and grounds" loading="lazy"></figure>
+          <figure><img src="images/ewcc-lobby.jpg" alt="Lobby of Building One at 1751 West Diehl Road, East West Corporate Center" loading="lazy"><figcaption>Building One lobby</figcaption></figure>
         </div>
-        <div class="body">
-          <h3>East West Corporate Center</h3>
-          <p>Two-building office park of about 197,000 square feet on 15.8 acres, with high visibility on Diehl Road near I-88 and Route 59.</p>
-          <div class="meta"><span>1751 and 1771 West Diehl Road</span><span>Naperville, Illinois</span></div>
-        </div>
-      </article>
-      <article class="card wide">
+      </div>
+      <article class="card fw">
         <div class="ph">
           <img src="images/aurora-front.jpg" alt="1444 North Farnsworth Avenue office building in Aurora, Illinois" loading="lazy">
           <span class="tag">Office</span>
@@ -329,10 +335,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <div class="meta"><span>1444 North Farnsworth Avenue</span><span>Aurora, Illinois</span></div>
         </div>
       </article>
-    </div>
-    <div class="gallery">
-      <figure><img src="images/ewcc-building.jpg" alt="East West Corporate Center building and grounds" loading="lazy"><figcaption>East West Corporate Center, Naperville</figcaption></figure>
-      <figure><img src="images/ewcc-lobby.jpg" alt="Lobby of Building One at 1751 West Diehl Road, East West Corporate Center" loading="lazy"><figcaption>East West Corporate Center, Building One lobby</figcaption></figure>
     </div>
   </div>
 </section>
