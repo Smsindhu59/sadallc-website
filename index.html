@@ -104,10 +104,13 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 .sig span{color:var(--mute);font-size:15px}
 .letter p{font-size:17px}
 .letter .open{font-family:"Instrument Serif",serif;font-size:clamp(24px,2.4vw,30px);line-height:1.3;margin-bottom:1.2em}
-.cards .card{grid-column:span 2}.cards .card:nth-child(n+4){grid-column:span 3}
-.cards .card:nth-child(n+4) .ph{aspect-ratio:16/9}
-@media(max-width:1000px){.cards .card,.cards .card:nth-child(n+4){grid-column:auto}.cards .card:nth-child(n+4) .ph{aspect-ratio:4/3}.cards .card.card:last-child{grid-column:1/-1}.cards .card.card:last-child .ph{aspect-ratio:16/11}}
-@media(max-width:640px){.cards .card.card:last-child .ph{aspect-ratio:4/3}}
+.cards .card,.cards .stackph{grid-column:span 2}
+.stackph{display:grid;grid-template-rows:1fr 1fr;gap:24px}
+.stackph figure{margin:0;position:relative;border-radius:6px;overflow:hidden;min-height:0}
+.stackph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.stackph figcaption{position:absolute;left:16px;bottom:16px;background:rgba(13,23,32,.75);padding:6px 12px;border-radius:999px;font-size:13px}
+@media(max-width:1000px){.cards .card,.cards .stackph{grid-column:auto}.cards .stackph{grid-column:1/-1;grid-template-rows:none;grid-template-columns:1fr 1fr}.stackph figure{aspect-ratio:4/3}.cards .card.card:last-child{grid-column:1/-1}.cards .card.card:last-child .ph{aspect-ratio:16/11}}
+@media(max-width:640px){.cards .stackph{grid-template-columns:1fr}.cards .card.card:last-child .ph{aspect-ratio:4/3}}
 .cards .card .ph.tall-ph{aspect-ratio:5/6}
 /* esg */
 .esg{background:var(--panel)}
@@ -212,17 +215,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
     <div class="cards">
       <article class="card">
         <div class="ph">
-          <img src="images/highland-exterior.jpg" alt="SADA Highland Landmark with SADA Capital signage, Downers Grove" loading="lazy" style="object-position:50% 35%">
-          <span class="tag">Corporate headquarters</span>
-        </div>
-        <div class="body">
-          <h3>SADA Highland Landmark</h3>
-          <p>Modern glass office building in the Highland Landmark office park, home to SADA Capital's corporate headquarters, with an executive boardroom, tenant lounges and a café overlooking the grounds.</p>
-          <div class="meta"><span>3005 Highland Parkway</span><span>Downers Grove, Illinois</span></div>
-        </div>
-      </article>
-      <article class="card">
-        <div class="ph">
           <img src="images/dickies-hq.jpg" alt="Dickies World Headquarters at 500 Taylor Street, Fort Worth, at night" loading="lazy">
           <span class="tag">Corporate headquarters</span>
         </div>
@@ -241,6 +233,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <h3>The Tower</h3>
           <p>Landmark glass high-rise in the heart of downtown Fort Worth, with restaurants and a landscaped plaza at street level.</p>
           <div class="meta"><span>Downtown Fort Worth, Texas</span></div>
+        </div>
+      </article>
+      <div class="stackph">
+        <figure><img src="images/tower-garden.jpg" alt="Landscaped seating garden at the entrance of The Tower" loading="lazy"><figcaption>The Tower entrance</figcaption></figure>
+        <figure><img src="images/tower-street.jpg" alt="The Tower at street level at night, Fort Worth" loading="lazy"><figcaption>The Tower at night</figcaption></figure>
+      </div>
+      <article class="card">
+        <div class="ph">
+          <img src="images/highland-exterior.jpg" alt="SADA Highland Landmark with SADA Capital signage, Downers Grove" loading="lazy" style="object-position:50% 35%">
+          <span class="tag">Corporate headquarters</span>
+        </div>
+        <div class="body">
+          <h3>SADA Highland Landmark</h3>
+          <p>Modern glass office building in the Highland Landmark office park, home to SADA Capital's corporate headquarters, with an executive boardroom, tenant lounges and a café overlooking the grounds.</p>
+          <div class="meta"><span>3005 Highland Parkway</span><span>Downers Grove, Illinois</span></div>
         </div>
       </article>
       <article class="card">
@@ -267,8 +274,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       </article>
     </div>
     <div class="gallery">
-      <figure class="w2"><img src="images/tower-street.jpg" alt="Street-level restaurants at The Tower, Fort Worth, at night" loading="lazy"><figcaption>The Tower at street level</figcaption></figure>
-      <figure><img src="images/tower-garden.jpg" alt="Landscaped seating garden at the entrance of The Tower" loading="lazy"><figcaption>The Tower garden entrance</figcaption></figure>
       <figure><img src="images/highland-boardroom.jpg" alt="Executive boardroom at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark boardroom</figcaption></figure>
       <figure><img src="images/highland-lounge.jpg" alt="Tenant lounge with wood-slat ceiling at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark lounge</figcaption></figure>
       <figure><img src="images/highland-cafe.jpg" alt="Café seating along the windows at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark café</figcaption></figure>
