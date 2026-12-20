@@ -111,7 +111,16 @@ nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1}
 .stackph figcaption{position:absolute;left:16px;bottom:16px;background:rgba(13,23,32,.75);padding:6px 12px;border-radius:999px;font-size:13px}
 @media(max-width:1000px){.cards .card,.cards .stackph{grid-column:auto}.cards .stackph{grid-column:1/-1;grid-template-rows:none;grid-template-columns:1fr 1fr}.stackph figure{aspect-ratio:4/3}.cards .card.card:last-child{grid-column:1/-1}.cards .card.card:last-child .ph{aspect-ratio:16/11}}
 @media(max-width:640px){.cards .stackph{grid-template-columns:1fr}.cards .card.card:last-child .ph{aspect-ratio:4/3}}
+.cards .sidephoto{grid-column:span 2;margin:0;position:relative;border-radius:6px;overflow:hidden;min-height:260px}
+.sidephoto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sidephoto figcaption{position:absolute;left:16px;bottom:16px;background:rgba(13,23,32,.75);padding:6px 12px;border-radius:999px;font-size:13px}
+.cards .card.wide{grid-column:span 3}.cards .card.wide .ph{aspect-ratio:16/9}
+@media(max-width:1000px){.cards .sidephoto,.cards .card.wide{grid-column:auto}.cards .card.wide .ph{aspect-ratio:4/3}.cards .card.card:last-child{grid-column:1/-1}.cards .card.card:last-child .ph{aspect-ratio:16/11}}
+@media(max-width:640px){.cards .sidephoto{min-height:0;aspect-ratio:4/3}.cards .card.card:last-child .ph{aspect-ratio:4/3}}
 .cards .card .ph.tall-ph{aspect-ratio:5/6}
+@media(max-width:1000px){.cards .sidephoto{order:1}.cards .card.wide{order:2}.cards .card.hl{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cards .card.hl .ph{aspect-ratio:16/11}.cards .card.hl .body{align-self:center}.cards .card.card.wide:last-child{grid-column:auto;display:block}.cards .card.card.wide:last-child .ph{aspect-ratio:4/3}}
+@media(max-width:640px){.cards .card.hl{display:block}.cards .card.hl .ph{aspect-ratio:4/3}}
+
 /* esg */
 .esg{background:var(--panel)}
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;margin-top:40px}
@@ -239,7 +248,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
         <figure><img src="images/tower-garden.jpg" alt="Landscaped seating garden at the entrance of The Tower" loading="lazy"><figcaption>The Tower entrance</figcaption></figure>
         <figure><img src="images/tower-street.jpg" alt="The Tower at street level at night, Fort Worth" loading="lazy"><figcaption>The Tower at night</figcaption></figure>
       </div>
-      <article class="card">
+      <figure class="sidephoto"><img src="images/highland-boardroom.jpg" alt="Executive boardroom at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark boardroom</figcaption></figure>
+      <article class="card hl">
         <div class="ph">
           <img src="images/highland-exterior.jpg" alt="SADA Highland Landmark with SADA Capital signage, Downers Grove" loading="lazy" style="object-position:50% 35%">
           <span class="tag">Corporate headquarters</span>
@@ -250,7 +260,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <div class="meta"><span>3005 Highland Parkway</span><span>Downers Grove, Illinois</span></div>
         </div>
       </article>
-      <article class="card">
+      <figure class="sidephoto"><img src="images/highland-lounge.jpg" alt="Tenant lounge with wood-slat ceiling at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark lounge</figcaption></figure>
+      <article class="card wide">
         <div class="ph">
           <img src="images/ewcc-front.jpg" alt="East West Corporate Center office park in Naperville, Illinois" loading="lazy">
           <span class="tag">Office park</span>
@@ -261,7 +272,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
           <div class="meta"><span>1751 and 1771 West Diehl Road</span><span>Naperville, Illinois</span></div>
         </div>
       </article>
-      <article class="card">
+      <article class="card wide">
         <div class="ph">
           <img src="images/aurora-front.jpg" alt="1444 North Farnsworth Avenue office building in Aurora, Illinois" loading="lazy">
           <span class="tag">Office</span>
@@ -274,10 +285,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;
       </article>
     </div>
     <div class="gallery">
-      <figure><img src="images/highland-boardroom.jpg" alt="Executive boardroom at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark boardroom</figcaption></figure>
-      <figure><img src="images/highland-lounge.jpg" alt="Tenant lounge with wood-slat ceiling at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark lounge</figcaption></figure>
       <figure><img src="images/highland-cafe.jpg" alt="Café seating along the windows at SADA Highland Landmark" loading="lazy"><figcaption>SADA Highland Landmark café</figcaption></figure>
-      <figure class="w2"><img src="images/ewcc-building.jpg" alt="East West Corporate Center building and grounds" loading="lazy"><figcaption>East West Corporate Center, Naperville</figcaption></figure>
+      <figure><img src="images/ewcc-building.jpg" alt="East West Corporate Center building and grounds" loading="lazy"><figcaption>East West Corporate Center, Naperville</figcaption></figure>
       <figure><img src="images/ewcc-lobby.jpg" alt="Lobby of Building One at 1751 West Diehl Road, East West Corporate Center" loading="lazy"><figcaption>East West Corporate Center, Building One lobby</figcaption></figure>
     </div>
   </div>
